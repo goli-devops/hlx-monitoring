@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:23:10.416034+00:00",
+  "generated_at": "2026-12-19T05:28:50.189855+00:00",
   "sites": {
     "https://83932.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -9,7 +9,7 @@
       "name": "SOGO S01",
       "group": "SOGO",
       "url": "https://83932.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557793+00:00"
+      "last_checked": "2026-12-19T05:28:32.992526+00:00"
     },
     "https://83775.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -19,37 +19,37 @@
       "name": "SOGO S02",
       "group": "SOGO",
       "url": "https://83775.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557742+00:00"
+      "last_checked": "2026-12-19T05:28:33.749304+00:00"
     },
     "https://83936.staygrid.com/frontdesk/login": {
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='83936.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:35.641603+00:00",
+      "last_alert": "2026-12-19T05:28:35.641621+00:00",
+      "name": "SOGO S03",
+      "group": "SOGO",
+      "url": "https://83936.staygrid.com/frontdesk/login",
+      "last_checked": "2026-12-19T05:28:35.641624+00:00"
+    },
+    "https://84612.staygrid.com/frontdesk/login": {
       "status": "up",
       "detail": "HTTP 200",
       "down_since": null,
       "last_alert": null,
-      "name": "SOGO S03",
-      "group": "SOGO",
-      "url": "https://83936.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557693+00:00"
-    },
-    "https://84612.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='84612.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:22:59.614031+00:00",
-      "last_alert": "2026-12-19T05:22:59.614049+00:00",
       "name": "SOGO S04",
       "group": "SOGO",
       "url": "https://84612.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:59.614051+00:00"
+      "last_checked": "2026-12-19T05:28:33.749238+00:00"
     },
     "https://80992.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='80992.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:22:58.557877+00:00",
-      "last_alert": "2026-12-19T05:22:58.557879+00:00",
+      "status": "up",
+      "detail": "HTTP 200",
+      "down_since": null,
+      "last_alert": null,
       "name": "SOGO S05",
       "group": "SOGO",
       "url": "https://80992.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557880+00:00"
+      "last_checked": "2026-12-19T05:28:35.003795+00:00"
     },
     "https://80504.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -59,7 +59,7 @@
       "name": "SOGO S06",
       "group": "SOGO",
       "url": "https://80504.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557730+00:00"
+      "last_checked": "2026-12-19T05:28:33.749258+00:00"
     },
     "https://80505.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -69,7 +69,7 @@
       "name": "SOGO S07",
       "group": "SOGO",
       "url": "https://80505.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557771+00:00"
+      "last_checked": "2026-12-19T05:28:33.749285+00:00"
     },
     "https://84613.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -79,7 +79,7 @@
       "name": "SOGO S08",
       "group": "SOGO",
       "url": "https://84613.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557722+00:00"
+      "last_checked": "2026-12-19T05:28:33.749292+00:00"
     },
     "https://80715.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -89,7 +89,7 @@
       "name": "SOGO S34",
       "group": "SOGO",
       "url": "https://80715.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557786+00:00"
+      "last_checked": "2026-12-19T05:28:42.211723+00:00"
     },
     "https://80506.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -99,27 +99,27 @@
       "name": "SOGO S10",
       "group": "SOGO",
       "url": "https://80506.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557740+00:00"
+      "last_checked": "2026-12-19T05:28:34.378621+00:00"
     },
     "https://80717.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80717.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:36.455487+00:00",
+      "last_alert": "2026-12-19T05:28:36.455507+00:00",
       "name": "SOGO S09",
       "group": "SOGO",
       "url": "https://80717.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557769+00:00"
+      "last_checked": "2026-12-19T05:28:36.455510+00:00"
     },
     "https://83937.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='83937.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:37.007436+00:00",
+      "last_alert": "2026-12-19T05:28:37.007451+00:00",
       "name": "SOGO S11",
       "group": "SOGO",
       "url": "https://83937.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557732+00:00"
+      "last_checked": "2026-12-19T05:28:37.007453+00:00"
     },
     "https://83776.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -129,7 +129,7 @@
       "name": "SOGO S12",
       "group": "SOGO",
       "url": "https://83776.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557718+00:00"
+      "last_checked": "2026-12-19T05:28:33.749262+00:00"
     },
     "https://81073.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -139,7 +139,7 @@
       "name": "SOGO S15",
       "group": "SOGO",
       "url": "https://81073.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557744+00:00"
+      "last_checked": "2026-12-19T05:28:33.749298+00:00"
     },
     "https://83938.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -149,17 +149,17 @@
       "name": "SOGO S14",
       "group": "SOGO",
       "url": "https://83938.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557726+00:00"
+      "last_checked": "2026-12-19T05:28:33.749288+00:00"
     },
     "https://83777.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='83777.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:35.003869+00:00",
+      "last_alert": "2026-12-19T05:28:35.003872+00:00",
       "name": "SOGO S13",
       "group": "SOGO",
       "url": "https://83777.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557746+00:00"
+      "last_checked": "2026-12-19T05:28:35.003874+00:00"
     },
     "https://80712.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -169,7 +169,7 @@
       "name": "SOGO S16",
       "group": "SOGO",
       "url": "https://80712.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557748+00:00"
+      "last_checked": "2026-12-19T05:28:33.749266+00:00"
     },
     "https://80722.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -179,7 +179,7 @@
       "name": "SOGO S19",
       "group": "SOGO",
       "url": "https://80722.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557749+00:00"
+      "last_checked": "2026-12-19T05:28:33.749273+00:00"
     },
     "https://79264.staygrid.com/frontdesk/login": {
       "status": "down",
@@ -189,7 +189,7 @@
       "name": "SOGO S18",
       "group": "SOGO",
       "url": "https://79264.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:00.586543+00:00"
+      "last_checked": "2026-12-19T05:28:37.558843+00:00"
     },
     "https://80302.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -199,17 +199,17 @@
       "name": "SOGO S17",
       "group": "SOGO",
       "url": "https://80302.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557728+00:00"
+      "last_checked": "2026-12-19T05:28:33.749269+00:00"
     },
     "https://80507.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80507.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:38.138535+00:00",
+      "last_alert": "2026-12-19T05:28:38.138552+00:00",
       "name": "SOGO S23",
       "group": "SOGO",
       "url": "https://80507.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557776+00:00"
+      "last_checked": "2026-12-19T05:28:38.138558+00:00"
     },
     "https://83940.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -219,7 +219,7 @@
       "name": "SOGO S22",
       "group": "SOGO",
       "url": "https://83940.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557778+00:00"
+      "last_checked": "2026-12-19T05:28:33.749312+00:00"
     },
     "https://80316.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -229,17 +229,17 @@
       "name": "SOGO S20",
       "group": "SOGO",
       "url": "https://80316.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557753+00:00"
+      "last_checked": "2026-12-19T05:28:33.749282+00:00"
     },
     "https://80994.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80994.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:40.495530+00:00",
+      "last_alert": "2026-12-19T05:28:40.495546+00:00",
       "name": "SOGO S26",
       "group": "SOGO",
       "url": "https://80994.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557780+00:00"
+      "last_checked": "2026-12-19T05:28:40.495547+00:00"
     },
     "https://80713.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -249,47 +249,47 @@
       "name": "SOGO S27",
       "group": "SOGO",
       "url": "https://80713.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557751+00:00"
+      "last_checked": "2026-12-19T05:28:33.749308+00:00"
     },
     "https://80509.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='80509.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:23:01.502837+00:00",
-      "last_alert": "2026-12-19T05:23:01.502839+00:00",
+      "status": "up",
+      "detail": "HTTP 200",
+      "down_since": null,
+      "last_alert": null,
       "name": "SOGO S29",
       "group": "SOGO",
       "url": "https://80509.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:01.502840+00:00"
+      "last_checked": "2026-12-19T05:28:34.378593+00:00"
     },
     "https://83941.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='83941.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:39.959368+00:00",
+      "last_alert": "2026-12-19T05:28:39.959383+00:00",
       "name": "SOGO S25",
       "group": "SOGO",
       "url": "https://83941.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557760+00:00"
+      "last_checked": "2026-12-19T05:28:39.959385+00:00"
     },
     "https://83939.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='83939.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:37.558917+00:00",
+      "last_alert": "2026-12-19T05:28:37.558920+00:00",
       "name": "SOGO S21",
       "group": "SOGO",
       "url": "https://83939.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557758+00:00"
+      "last_checked": "2026-12-19T05:28:37.558921+00:00"
     },
     "https://80723.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80723.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:39.386897+00:00",
+      "last_alert": "2026-12-19T05:28:39.386899+00:00",
       "name": "SOGO S24",
       "group": "SOGO",
       "url": "https://80723.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557762+00:00"
+      "last_checked": "2026-12-19T05:28:39.386900+00:00"
     },
     "https://80714.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -299,17 +299,17 @@
       "name": "SOGO S30",
       "group": "SOGO",
       "url": "https://80714.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557756+00:00"
+      "last_checked": "2026-12-19T05:28:37.558867+00:00"
     },
     "https://80508.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80508.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:41.058744+00:00",
+      "last_alert": "2026-12-19T05:28:41.058763+00:00",
       "name": "SOGO S28",
       "group": "SOGO",
       "url": "https://80508.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557766+00:00"
+      "last_checked": "2026-12-19T05:28:41.058765+00:00"
     },
     "https://83942.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -319,7 +319,7 @@
       "name": "SOGO S32",
       "group": "SOGO",
       "url": "https://83942.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557764+00:00"
+      "last_checked": "2026-12-19T05:28:34.378618+00:00"
     },
     "https://80960.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -329,7 +329,7 @@
       "name": "SOGO S31",
       "group": "SOGO",
       "url": "https://80960.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:01.502797+00:00"
+      "last_checked": "2026-12-19T05:28:34.378614+00:00"
     },
     "https://83944.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -339,7 +339,7 @@
       "name": "SOGO S35",
       "group": "SOGO",
       "url": "https://83944.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:01.502805+00:00"
+      "last_checked": "2026-12-19T05:28:37.558814+00:00"
     },
     "https://80413.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -349,17 +349,17 @@
       "name": "SOGO S39",
       "group": "SOGO",
       "url": "https://80413.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557801+00:00"
+      "last_checked": "2026-12-19T05:28:37.558855+00:00"
     },
     "https://83778.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='83778.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:23:02.352158+00:00",
-      "last_alert": "2026-12-19T05:23:02.352160+00:00",
+      "status": "up",
+      "detail": "HTTP 200",
+      "down_since": null,
+      "last_alert": null,
       "name": "SOGO S33",
       "group": "SOGO",
       "url": "https://83778.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:02.352161+00:00"
+      "last_checked": "2026-12-19T05:28:42.211669+00:00"
     },
     "https://80510.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -369,17 +369,17 @@
       "name": "SOGO S36",
       "group": "SOGO",
       "url": "https://80510.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557790+00:00"
+      "last_checked": "2026-12-19T05:28:37.558859+00:00"
     },
     "https://80511.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80511.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:42.211768+00:00",
+      "last_alert": "2026-12-19T05:28:42.211771+00:00",
       "name": "SOGO S38",
       "group": "SOGO",
       "url": "https://80511.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557773+00:00"
+      "last_checked": "2026-12-19T05:28:42.211772+00:00"
     },
     "https://80716.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -389,7 +389,7 @@
       "name": "SOGO S37",
       "group": "SOGO",
       "url": "https://80716.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557797+00:00"
+      "last_checked": "2026-12-19T05:28:37.558850+00:00"
     },
     "https://80512.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -399,7 +399,7 @@
       "name": "SOGO S40",
       "group": "SOGO",
       "url": "https://80512.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:03.357493+00:00"
+      "last_checked": "2026-12-19T05:28:37.558863+00:00"
     },
     "https://80993.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -409,27 +409,27 @@
       "name": "SOGO S41",
       "group": "SOGO",
       "url": "https://80993.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557782+00:00"
+      "last_checked": "2026-12-19T05:28:38.676374+00:00"
     },
     "https://80991.staygrid.com/frontdesk/login": {
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80991.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:42.732147+00:00",
+      "last_alert": "2026-12-19T05:28:42.732150+00:00",
+      "name": "SOGO S42",
+      "group": "SOGO",
+      "url": "https://80991.staygrid.com/frontdesk/login",
+      "last_checked": "2026-12-19T05:28:42.732152+00:00"
+    },
+    "https://80315.staygrid.com/frontdesk/login": {
       "status": "up",
       "detail": "HTTP 200",
       "down_since": null,
       "last_alert": null,
-      "name": "SOGO S42",
-      "group": "SOGO",
-      "url": "https://80991.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557784+00:00"
-    },
-    "https://80315.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='80315.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:23:03.357536+00:00",
-      "last_alert": "2026-12-19T05:23:03.357537+00:00",
       "name": "SOGO S43",
       "group": "SOGO",
       "url": "https://80315.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:03.357538+00:00"
+      "last_checked": "2026-12-19T05:28:39.386836+00:00"
     },
     "https://80514.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -439,7 +439,7 @@
       "name": "SOGO S46",
       "group": "SOGO",
       "url": "https://80514.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:02.352115+00:00"
+      "last_checked": "2026-12-19T05:28:39.386861+00:00"
     },
     "https://83945.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -449,7 +449,7 @@
       "name": "SOGO S44",
       "group": "SOGO",
       "url": "https://83945.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:03.357498+00:00"
+      "last_checked": "2026-12-19T05:28:41.689365+00:00"
     },
     "https://80513.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -459,17 +459,17 @@
       "name": "SOGO S45",
       "group": "SOGO",
       "url": "https://80513.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557787+00:00"
+      "last_checked": "2026-12-19T05:28:39.386857+00:00"
     },
     "https://83946.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='83946.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:23:04.171763+00:00",
-      "last_alert": "2026-12-19T05:23:04.171765+00:00",
+      "status": "up",
+      "detail": "HTTP 200",
+      "down_since": null,
+      "last_alert": null,
       "name": "SOGO S48",
       "group": "SOGO",
       "url": "https://83946.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:04.171766+00:00"
+      "last_checked": "2026-12-19T05:28:44.079158+00:00"
     },
     "https://80515.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -479,7 +479,7 @@
       "name": "SOGO S47",
       "group": "SOGO",
       "url": "https://80515.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557795+00:00"
+      "last_checked": "2026-12-19T05:28:41.689369+00:00"
     },
     "https://84614.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -489,17 +489,17 @@
       "name": "SOGO S51",
       "group": "SOGO",
       "url": "https://84614.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:03.357480+00:00"
+      "last_checked": "2026-12-19T05:28:41.689377+00:00"
     },
     "https://83947.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='83947.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:44.079215+00:00",
+      "last_alert": "2026-12-19T05:28:44.079219+00:00",
       "name": "SOGO S50",
       "group": "SOGO",
       "url": "https://83947.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557799+00:00"
+      "last_checked": "2026-12-19T05:28:44.079221+00:00"
     },
     "https://84008.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -509,17 +509,17 @@
       "name": "SOGO S52",
       "group": "SOGO",
       "url": "https://84008.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:22:58.557802+00:00"
+      "last_checked": "2026-12-19T05:28:42.211709+00:00"
     },
     "https://80343.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80343.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:45.132487+00:00",
+      "last_alert": "2026-12-19T05:28:45.132489+00:00",
       "name": "EUROTEL E02",
       "group": "EUROTEL",
       "url": "https://80343.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:03.357484+00:00"
+      "last_checked": "2026-12-19T05:28:45.132490+00:00"
     },
     "https://80516.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -529,27 +529,27 @@
       "name": "SOGO S49",
       "group": "SOGO",
       "url": "https://80516.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:04.171706+00:00"
+      "last_checked": "2026-12-19T05:28:41.689373+00:00"
     },
     "https://80353.staygrid.com/frontdesk/login": {
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80353.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:45.677940+00:00",
+      "last_alert": "2026-12-19T05:28:45.677957+00:00",
+      "name": "EUROTEL E05",
+      "group": "EUROTEL",
+      "url": "https://80353.staygrid.com/frontdesk/login",
+      "last_checked": "2026-12-19T05:28:45.677958+00:00"
+    },
+    "https://80340.staygrid.com/frontdesk/login": {
       "status": "up",
       "detail": "HTTP 200",
       "down_since": null,
       "last_alert": null,
-      "name": "EUROTEL E05",
-      "group": "EUROTEL",
-      "url": "https://80353.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:01.502772+00:00"
-    },
-    "https://80340.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='80340.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:23:04.973276+00:00",
-      "last_alert": "2026-12-19T05:23:04.973278+00:00",
       "name": "EUROTEL E07",
       "group": "EUROTEL",
       "url": "https://80340.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:04.973280+00:00"
+      "last_checked": "2026-12-19T05:28:46.848323+00:00"
     },
     "https://80342.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -559,7 +559,7 @@
       "name": "EUROTEL E03",
       "group": "EUROTEL",
       "url": "https://80342.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:04.973223+00:00"
+      "last_checked": "2026-12-19T05:28:41.689343+00:00"
     },
     "https://80297.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -569,7 +569,7 @@
       "name": "EUROTEL E08",
       "group": "EUROTEL",
       "url": "https://80297.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:01.502793+00:00"
+      "last_checked": "2026-12-19T05:28:42.211714+00:00"
     },
     "https://80307.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -579,7 +579,7 @@
       "name": "EUROTEL E04",
       "group": "EUROTEL",
       "url": "https://80307.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:00.586483+00:00"
+      "last_checked": "2026-12-19T05:28:45.132451+00:00"
     },
     "https://78868.staygrid.com/frontdesk/login": {
       "status": "down",
@@ -589,17 +589,17 @@
       "name": "EUROTEL E10",
       "group": "EUROTEL",
       "url": "https://78868.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:05.924621+00:00"
+      "last_checked": "2026-12-19T05:28:47.374007+00:00"
     },
     "https://90594.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='90594.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:23:06.862702+00:00",
-      "last_alert": "2026-12-19T05:23:06.862705+00:00",
+      "status": "up",
+      "detail": "HTTP 200",
+      "down_since": null,
+      "last_alert": null,
       "name": "ASTROTEL A02",
       "group": "ASTROTEL",
       "url": "https://90594.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:06.862707+00:00"
+      "last_checked": "2026-12-19T05:28:48.581035+00:00"
     },
     "https://90595.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -609,27 +609,27 @@
       "name": "ASTROTEL A03",
       "group": "ASTROTEL",
       "url": "https://90595.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:02.352092+00:00"
+      "last_checked": "2026-12-19T05:28:42.211719+00:00"
     },
     "https://90597.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='90597.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:23:07.676233+00:00",
-      "last_alert": "2026-12-19T05:23:07.676252+00:00",
-      "name": "ASTROTEL A05",
-      "group": "ASTROTEL",
-      "url": "https://90597.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:07.676254+00:00"
-    },
-    "https://90596.staygrid.com/frontdesk/login": {
       "status": "up",
       "detail": "HTTP 200",
       "down_since": null,
       "last_alert": null,
+      "name": "ASTROTEL A05",
+      "group": "ASTROTEL",
+      "url": "https://90597.staygrid.com/frontdesk/login",
+      "last_checked": "2026-12-19T05:28:45.132429+00:00"
+    },
+    "https://90596.staygrid.com/frontdesk/login": {
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='90596.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:49.655391+00:00",
+      "last_alert": "2026-12-19T05:28:49.655409+00:00",
       "name": "ASTROTEL A04",
       "group": "ASTROTEL",
       "url": "https://90596.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:02.352119+00:00"
+      "last_checked": "2026-12-19T05:28:49.655411+00:00"
     },
     "https://90861.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -639,27 +639,27 @@
       "name": "DREAM D02",
       "group": "DREAM",
       "url": "https://90861.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:03.357487+00:00"
+      "last_checked": "2026-12-19T05:28:50.189851+00:00"
     },
     "https://90859.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='90859.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:23:09.564147+00:00",
-      "last_alert": "2026-12-19T05:23:09.564163+00:00",
+      "status": "up",
+      "detail": "HTTP 200",
+      "down_since": null,
+      "last_alert": null,
       "name": "DREAM D01",
       "group": "DREAM",
       "url": "https://90859.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:09.564166+00:00"
+      "last_checked": "2026-12-19T05:28:48.018326+00:00"
     },
     "https://91028.staygrid.com/frontdesk/login": {
-      "status": "down",
-      "detail": "ReadTimeout: HTTPSConnectionPool(host='91028.staygrid.com', port=443): Read timed out. (read timeout=10)",
-      "down_since": "2026-12-19T05:23:08.493424+00:00",
-      "last_alert": "2026-12-19T05:23:08.493440+00:00",
+      "status": "up",
+      "detail": "HTTP 200",
+      "down_since": null,
+      "last_alert": null,
       "name": "ASTROTEL A09",
       "group": "ASTROTEL",
       "url": "https://91028.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:08.493442+00:00"
+      "last_checked": "2026-12-19T05:28:47.373974+00:00"
     },
     "https://91501.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -669,7 +669,7 @@
       "name": "ASTROTEL A08",
       "group": "ASTROTEL",
       "url": "https://91501.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:04.171728+00:00"
+      "last_checked": "2026-12-19T05:28:50.189829+00:00"
     },
     "https://90598.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -679,7 +679,7 @@
       "name": "ASTROTEL A07",
       "group": "ASTROTEL",
       "url": "https://90598.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:03.357461+00:00"
+      "last_checked": "2026-12-19T05:28:42.732086+00:00"
     },
     "https://90863.staygrid.com/frontdesk/login": {
       "status": "up",
@@ -689,27 +689,27 @@
       "name": "DREAM D04",
       "group": "DREAM",
       "url": "https://90863.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:03.357489+00:00"
+      "last_checked": "2026-12-19T05:28:44.610609+00:00"
     },
     "https://80303.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='80303.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:48.581098+00:00",
+      "last_alert": "2026-12-19T05:28:48.581101+00:00",
       "name": "APO VIEW AVH",
       "group": "APO VIEW",
       "url": "https://80303.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:01.502801+00:00"
+      "last_checked": "2026-12-19T05:28:48.581103+00:00"
     },
     "https://90593.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "ReadTimeout: HTTPSConnectionPool(host='90593.staygrid.com', port=443): Read timed out. (read timeout=10)",
+      "down_since": "2026-12-19T05:28:49.122331+00:00",
+      "last_alert": "2026-12-19T05:28:49.122349+00:00",
       "name": "ASTROTEL A01",
       "group": "ASTROTEL",
       "url": "https://90593.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-19T05:23:06.862656+00:00"
+      "last_checked": "2026-12-19T05:28:49.122351+00:00"
     }
   }
 }
