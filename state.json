@@ -1,715 +1,715 @@
 {
-  "generated_at": "2026-12-24T16:20:43.853870+00:00",
+  "generated_at": "2026-12-24T16:28:46.506940+00:00",
   "sites": {
     "https://83932.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:15.452987+00:00",
+      "last_alert": "2026-12-24T16:28:15.453004+00:00",
       "name": "SOGO S01",
       "group": "SOGO",
       "url": "https://83932.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853736+00:00"
+      "last_checked": "2026-12-24T16:28:15.453007+00:00"
     },
     "https://83775.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:10.191551+00:00",
+      "last_alert": "2026-12-24T16:28:10.191569+00:00",
       "name": "SOGO S02",
       "group": "SOGO",
       "url": "https://83775.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853710+00:00"
+      "last_checked": "2026-12-24T16:28:10.191570+00:00"
     },
     "https://83936.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:08.332218+00:00",
+      "last_alert": "2026-12-24T16:28:08.332234+00:00",
       "name": "SOGO S03",
       "group": "SOGO",
       "url": "https://83936.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853699+00:00"
+      "last_checked": "2026-12-24T16:28:08.332236+00:00"
     },
     "https://84612.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:12.811731+00:00",
+      "last_alert": "2026-12-24T16:28:12.811747+00:00",
       "name": "SOGO S04",
       "group": "SOGO",
       "url": "https://84612.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853715+00:00"
+      "last_checked": "2026-12-24T16:28:12.811748+00:00"
     },
     "https://80992.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:06.785529+00:00",
+      "last_alert": "2026-12-24T16:28:06.785551+00:00",
       "name": "SOGO S05",
       "group": "SOGO",
       "url": "https://80992.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853726+00:00"
+      "last_checked": "2026-12-24T16:28:06.785553+00:00"
     },
     "https://80504.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:14.394089+00:00",
+      "last_alert": "2026-12-24T16:28:14.394106+00:00",
       "name": "SOGO S06",
       "group": "SOGO",
       "url": "https://80504.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853679+00:00"
+      "last_checked": "2026-12-24T16:28:14.394107+00:00"
     },
     "https://80505.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:07.609535+00:00",
+      "last_alert": "2026-12-24T16:28:07.609552+00:00",
       "name": "SOGO S07",
       "group": "SOGO",
       "url": "https://80505.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853729+00:00"
+      "last_checked": "2026-12-24T16:28:07.609554+00:00"
     },
     "https://84613.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:09.667483+00:00",
+      "last_alert": "2026-12-24T16:28:09.667501+00:00",
       "name": "SOGO S08",
       "group": "SOGO",
       "url": "https://84613.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853734+00:00"
+      "last_checked": "2026-12-24T16:28:09.667503+00:00"
     },
     "https://80715.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:31.394810+00:00",
+      "last_alert": "2026-12-24T16:28:31.394829+00:00",
       "name": "SOGO S34",
       "group": "SOGO",
       "url": "https://80715.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853801+00:00"
+      "last_checked": "2026-12-24T16:28:31.394830+00:00"
     },
     "https://80506.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:10.834963+00:00",
+      "last_alert": "2026-12-24T16:28:10.834983+00:00",
       "name": "SOGO S10",
       "group": "SOGO",
       "url": "https://80506.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853707+00:00"
+      "last_checked": "2026-12-24T16:28:10.834985+00:00"
     },
     "https://80717.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:11.543974+00:00",
+      "last_alert": "2026-12-24T16:28:11.543988+00:00",
       "name": "SOGO S09",
       "group": "SOGO",
       "url": "https://80717.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853739+00:00"
+      "last_checked": "2026-12-24T16:28:11.543990+00:00"
     },
     "https://83937.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:12.273746+00:00",
+      "last_alert": "2026-12-24T16:28:12.273763+00:00",
       "name": "SOGO S11",
       "group": "SOGO",
       "url": "https://83937.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853703+00:00"
+      "last_checked": "2026-12-24T16:28:12.273765+00:00"
     },
     "https://83776.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:09.042314+00:00",
+      "last_alert": "2026-12-24T16:28:09.042333+00:00",
       "name": "SOGO S12",
       "group": "SOGO",
       "url": "https://83776.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853731+00:00"
+      "last_checked": "2026-12-24T16:28:09.042335+00:00"
     },
     "https://81073.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:14.927965+00:00",
+      "last_alert": "2026-12-24T16:28:14.927981+00:00",
       "name": "SOGO S15",
       "group": "SOGO",
       "url": "https://81073.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853742+00:00"
+      "last_checked": "2026-12-24T16:28:14.927982+00:00"
     },
     "https://83938.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:13.346037+00:00",
+      "last_alert": "2026-12-24T16:28:13.346052+00:00",
       "name": "SOGO S14",
       "group": "SOGO",
       "url": "https://83938.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853713+00:00"
+      "last_checked": "2026-12-24T16:28:13.346054+00:00"
     },
     "https://83777.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:13.867571+00:00",
+      "last_alert": "2026-12-24T16:28:13.867587+00:00",
       "name": "SOGO S13",
       "group": "SOGO",
       "url": "https://83777.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853723+00:00"
+      "last_checked": "2026-12-24T16:28:13.867589+00:00"
     },
     "https://80712.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:16.075227+00:00",
+      "last_alert": "2026-12-24T16:28:16.075244+00:00",
       "name": "SOGO S16",
       "group": "SOGO",
       "url": "https://80712.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853744+00:00"
+      "last_checked": "2026-12-24T16:28:16.075246+00:00"
     },
     "https://80722.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:17.239940+00:00",
+      "last_alert": "2026-12-24T16:28:17.239956+00:00",
       "name": "SOGO S19",
       "group": "SOGO",
       "url": "https://80722.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853746+00:00"
+      "last_checked": "2026-12-24T16:28:17.239958+00:00"
     },
     "https://79264.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:19.475181+00:00",
+      "last_alert": "2026-12-24T16:28:19.475197+00:00",
       "name": "SOGO S18",
       "group": "SOGO",
       "url": "https://79264.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853764+00:00"
+      "last_checked": "2026-12-24T16:28:19.475199+00:00"
     },
     "https://80302.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:16.604655+00:00",
+      "last_alert": "2026-12-24T16:28:16.604674+00:00",
       "name": "SOGO S17",
       "group": "SOGO",
       "url": "https://80302.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853778+00:00"
+      "last_checked": "2026-12-24T16:28:16.604677+00:00"
     },
     "https://80507.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:20.534363+00:00",
+      "last_alert": "2026-12-24T16:28:20.534378+00:00",
       "name": "SOGO S23",
       "group": "SOGO",
       "url": "https://80507.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853749+00:00"
+      "last_checked": "2026-12-24T16:28:20.534380+00:00"
     },
     "https://83940.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:18.941544+00:00",
+      "last_alert": "2026-12-24T16:28:18.941560+00:00",
       "name": "SOGO S22",
       "group": "SOGO",
       "url": "https://83940.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853762+00:00"
+      "last_checked": "2026-12-24T16:28:18.941561+00:00"
     },
     "https://80316.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:17.779976+00:00",
+      "last_alert": "2026-12-24T16:28:17.779996+00:00",
       "name": "SOGO S20",
       "group": "SOGO",
       "url": "https://80316.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853767+00:00"
+      "last_checked": "2026-12-24T16:28:17.779998+00:00"
     },
     "https://80994.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:23.918693+00:00",
+      "last_alert": "2026-12-24T16:28:23.918708+00:00",
       "name": "SOGO S26",
       "group": "SOGO",
       "url": "https://80994.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853771+00:00"
+      "last_checked": "2026-12-24T16:28:23.918709+00:00"
     },
     "https://80713.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:22.857882+00:00",
+      "last_alert": "2026-12-24T16:28:22.857897+00:00",
       "name": "SOGO S27",
       "group": "SOGO",
       "url": "https://80713.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853756+00:00"
+      "last_checked": "2026-12-24T16:28:22.857898+00:00"
     },
     "https://80509.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:22.321784+00:00",
+      "last_alert": "2026-12-24T16:28:22.321801+00:00",
       "name": "SOGO S29",
       "group": "SOGO",
       "url": "https://80509.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853759+00:00"
+      "last_checked": "2026-12-24T16:28:22.321803+00:00"
     },
     "https://83941.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:21.065332+00:00",
+      "last_alert": "2026-12-24T16:28:21.065348+00:00",
       "name": "SOGO S25",
       "group": "SOGO",
       "url": "https://83941.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853773+00:00"
+      "last_checked": "2026-12-24T16:28:21.065349+00:00"
     },
     "https://83939.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:18.412818+00:00",
+      "last_alert": "2026-12-24T16:28:18.412837+00:00",
       "name": "SOGO S21",
       "group": "SOGO",
       "url": "https://83939.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853754+00:00"
+      "last_checked": "2026-12-24T16:28:18.412839+00:00"
     },
     "https://80723.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:20.004198+00:00",
+      "last_alert": "2026-12-24T16:28:20.004215+00:00",
       "name": "SOGO S24",
       "group": "SOGO",
       "url": "https://80723.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853751+00:00"
+      "last_checked": "2026-12-24T16:28:20.004216+00:00"
     },
     "https://80714.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:21.595910+00:00",
+      "last_alert": "2026-12-24T16:28:21.595927+00:00",
       "name": "SOGO S30",
       "group": "SOGO",
       "url": "https://80714.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853769+00:00"
+      "last_checked": "2026-12-24T16:28:21.595928+00:00"
     },
     "https://80508.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:23.389299+00:00",
+      "last_alert": "2026-12-24T16:28:23.389315+00:00",
       "name": "SOGO S28",
       "group": "SOGO",
       "url": "https://80508.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853776+00:00"
+      "last_checked": "2026-12-24T16:28:23.389317+00:00"
     },
     "https://83942.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:24.979997+00:00",
+      "last_alert": "2026-12-24T16:28:24.980016+00:00",
       "name": "SOGO S32",
       "group": "SOGO",
       "url": "https://83942.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853780+00:00"
+      "last_checked": "2026-12-24T16:28:24.980018+00:00"
     },
     "https://80960.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:24.444277+00:00",
+      "last_alert": "2026-12-24T16:28:24.444295+00:00",
       "name": "SOGO S31",
       "group": "SOGO",
       "url": "https://80960.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853782+00:00"
+      "last_checked": "2026-12-24T16:28:24.444296+00:00"
     },
     "https://83944.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:26.578666+00:00",
+      "last_alert": "2026-12-24T16:28:26.578685+00:00",
       "name": "SOGO S35",
       "group": "SOGO",
       "url": "https://83944.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853785+00:00"
+      "last_checked": "2026-12-24T16:28:26.578686+00:00"
     },
     "https://80413.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:28.193905+00:00",
+      "last_alert": "2026-12-24T16:28:28.193924+00:00",
       "name": "SOGO S39",
       "group": "SOGO",
       "url": "https://80413.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853794+00:00"
+      "last_checked": "2026-12-24T16:28:28.193925+00:00"
     },
     "https://83778.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:25.511574+00:00",
+      "last_alert": "2026-12-24T16:28:25.511594+00:00",
       "name": "SOGO S33",
       "group": "SOGO",
       "url": "https://83778.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853790+00:00"
+      "last_checked": "2026-12-24T16:28:25.511596+00:00"
     },
     "https://80510.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:26.047997+00:00",
+      "last_alert": "2026-12-24T16:28:26.048017+00:00",
       "name": "SOGO S36",
       "group": "SOGO",
       "url": "https://80510.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853787+00:00"
+      "last_checked": "2026-12-24T16:28:26.048018+00:00"
     },
     "https://80511.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:27.657936+00:00",
+      "last_alert": "2026-12-24T16:28:27.657952+00:00",
       "name": "SOGO S38",
       "group": "SOGO",
       "url": "https://80511.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853792+00:00"
+      "last_checked": "2026-12-24T16:28:27.657953+00:00"
     },
     "https://80716.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:27.111308+00:00",
+      "last_alert": "2026-12-24T16:28:27.111325+00:00",
       "name": "SOGO S37",
       "group": "SOGO",
       "url": "https://80716.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853796+00:00"
+      "last_checked": "2026-12-24T16:28:27.111327+00:00"
     },
     "https://80512.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:31.924394+00:00",
+      "last_alert": "2026-12-24T16:28:31.924413+00:00",
       "name": "SOGO S40",
       "group": "SOGO",
       "url": "https://80512.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853803+00:00"
+      "last_checked": "2026-12-24T16:28:31.924415+00:00"
     },
     "https://80993.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:30.317939+00:00",
+      "last_alert": "2026-12-24T16:28:30.317956+00:00",
       "name": "SOGO S41",
       "group": "SOGO",
       "url": "https://80993.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853798+00:00"
+      "last_checked": "2026-12-24T16:28:30.317958+00:00"
     },
     "https://80991.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:29.779925+00:00",
+      "last_alert": "2026-12-24T16:28:29.779942+00:00",
       "name": "SOGO S42",
       "group": "SOGO",
       "url": "https://80991.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853808+00:00"
+      "last_checked": "2026-12-24T16:28:29.779944+00:00"
     },
     "https://80315.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:29.249018+00:00",
+      "last_alert": "2026-12-24T16:28:29.249038+00:00",
       "name": "SOGO S43",
       "group": "SOGO",
       "url": "https://80315.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853806+00:00"
+      "last_checked": "2026-12-24T16:28:29.249040+00:00"
     },
     "https://80514.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:32.459692+00:00",
+      "last_alert": "2026-12-24T16:28:32.459708+00:00",
       "name": "SOGO S46",
       "group": "SOGO",
       "url": "https://80514.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853816+00:00"
+      "last_checked": "2026-12-24T16:28:32.459709+00:00"
     },
     "https://83945.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:30.847395+00:00",
+      "last_alert": "2026-12-24T16:28:30.847412+00:00",
       "name": "SOGO S44",
       "group": "SOGO",
       "url": "https://83945.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853810+00:00"
+      "last_checked": "2026-12-24T16:28:30.847413+00:00"
     },
     "https://80513.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:28.720692+00:00",
+      "last_alert": "2026-12-24T16:28:28.720712+00:00",
       "name": "SOGO S45",
       "group": "SOGO",
       "url": "https://80513.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853811+00:00"
+      "last_checked": "2026-12-24T16:28:28.720714+00:00"
     },
     "https://83946.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:33.590138+00:00",
+      "last_alert": "2026-12-24T16:28:33.590155+00:00",
       "name": "SOGO S48",
       "group": "SOGO",
       "url": "https://83946.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853821+00:00"
+      "last_checked": "2026-12-24T16:28:33.590156+00:00"
     },
     "https://80515.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:32.996777+00:00",
+      "last_alert": "2026-12-24T16:28:32.996797+00:00",
       "name": "SOGO S47",
       "group": "SOGO",
       "url": "https://80515.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853813+00:00"
+      "last_checked": "2026-12-24T16:28:32.996799+00:00"
     },
     "https://84614.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:35.715005+00:00",
+      "last_alert": "2026-12-24T16:28:35.715024+00:00",
       "name": "SOGO S51",
       "group": "SOGO",
       "url": "https://84614.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853825+00:00"
+      "last_checked": "2026-12-24T16:28:35.715025+00:00"
     },
     "https://83947.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:34.652826+00:00",
+      "last_alert": "2026-12-24T16:28:34.652842+00:00",
       "name": "SOGO S50",
       "group": "SOGO",
       "url": "https://83947.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853823+00:00"
+      "last_checked": "2026-12-24T16:28:34.652843+00:00"
     },
     "https://84008.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:35.185131+00:00",
+      "last_alert": "2026-12-24T16:28:35.185147+00:00",
       "name": "SOGO S52",
       "group": "SOGO",
       "url": "https://84008.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853818+00:00"
+      "last_checked": "2026-12-24T16:28:35.185149+00:00"
     },
     "https://80343.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:37.307895+00:00",
+      "last_alert": "2026-12-24T16:28:37.307915+00:00",
       "name": "EUROTEL E02",
       "group": "EUROTEL",
       "url": "https://80343.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853829+00:00"
+      "last_checked": "2026-12-24T16:28:37.307917+00:00"
     },
     "https://80516.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:34.120021+00:00",
+      "last_alert": "2026-12-24T16:28:34.120042+00:00",
       "name": "SOGO S49",
       "group": "SOGO",
       "url": "https://80516.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853827+00:00"
+      "last_checked": "2026-12-24T16:28:34.120045+00:00"
     },
     "https://80353.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:40.047524+00:00",
+      "last_alert": "2026-12-24T16:28:40.047543+00:00",
       "name": "EUROTEL E05",
       "group": "EUROTEL",
       "url": "https://80353.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853836+00:00"
+      "last_checked": "2026-12-24T16:28:40.047545+00:00"
     },
     "https://80340.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:38.385551+00:00",
+      "last_alert": "2026-12-24T16:28:38.385571+00:00",
       "name": "EUROTEL E07",
       "group": "EUROTEL",
       "url": "https://80340.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853843+00:00"
+      "last_checked": "2026-12-24T16:28:38.385573+00:00"
     },
     "https://80342.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:37.849960+00:00",
+      "last_alert": "2026-12-24T16:28:37.849978+00:00",
       "name": "EUROTEL E03",
       "group": "EUROTEL",
       "url": "https://80342.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853832+00:00"
+      "last_checked": "2026-12-24T16:28:37.849979+00:00"
     },
     "https://80297.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:36.780324+00:00",
+      "last_alert": "2026-12-24T16:28:36.780340+00:00",
       "name": "EUROTEL E08",
       "group": "EUROTEL",
       "url": "https://80297.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853838+00:00"
+      "last_checked": "2026-12-24T16:28:36.780342+00:00"
     },
     "https://80307.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:36.248574+00:00",
+      "last_alert": "2026-12-24T16:28:36.248593+00:00",
       "name": "EUROTEL E04",
       "group": "EUROTEL",
       "url": "https://80307.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853834+00:00"
+      "last_checked": "2026-12-24T16:28:36.248594+00:00"
     },
     "https://78868.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:38.911100+00:00",
+      "last_alert": "2026-12-24T16:28:38.911117+00:00",
       "name": "EUROTEL E10",
       "group": "EUROTEL",
       "url": "https://78868.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853840+00:00"
+      "last_checked": "2026-12-24T16:28:38.911118+00:00"
     },
     "https://90594.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:41.102309+00:00",
+      "last_alert": "2026-12-24T16:28:41.102329+00:00",
       "name": "ASTROTEL A02",
       "group": "ASTROTEL",
       "url": "https://90594.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853850+00:00"
+      "last_checked": "2026-12-24T16:28:41.102330+00:00"
     },
     "https://90595.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:41.634236+00:00",
+      "last_alert": "2026-12-24T16:28:41.634256+00:00",
       "name": "ASTROTEL A03",
       "group": "ASTROTEL",
       "url": "https://90595.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853856+00:00"
+      "last_checked": "2026-12-24T16:28:41.634258+00:00"
     },
     "https://90597.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:42.790268+00:00",
+      "last_alert": "2026-12-24T16:28:42.790281+00:00",
       "name": "ASTROTEL A05",
       "group": "ASTROTEL",
       "url": "https://90597.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853868+00:00"
+      "last_checked": "2026-12-24T16:28:42.790283+00:00"
     },
     "https://90596.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:42.259330+00:00",
+      "last_alert": "2026-12-24T16:28:42.259350+00:00",
       "name": "ASTROTEL A04",
       "group": "ASTROTEL",
       "url": "https://90596.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853854+00:00"
+      "last_checked": "2026-12-24T16:28:42.259352+00:00"
     },
     "https://90861.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:45.437986+00:00",
+      "last_alert": "2026-12-24T16:28:45.438002+00:00",
       "name": "DREAM D02",
       "group": "DREAM",
       "url": "https://90861.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853860+00:00"
+      "last_checked": "2026-12-24T16:28:45.438004+00:00"
     },
     "https://90859.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:44.906816+00:00",
+      "last_alert": "2026-12-24T16:28:44.906832+00:00",
       "name": "DREAM D01",
       "group": "DREAM",
       "url": "https://90859.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853858+00:00"
+      "last_checked": "2026-12-24T16:28:44.906833+00:00"
     },
     "https://91028.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:44.372363+00:00",
+      "last_alert": "2026-12-24T16:28:44.372386+00:00",
       "name": "ASTROTEL A09",
       "group": "ASTROTEL",
       "url": "https://91028.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853862+00:00"
+      "last_checked": "2026-12-24T16:28:44.372388+00:00"
     },
     "https://91501.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:43.845652+00:00",
+      "last_alert": "2026-12-24T16:28:43.845671+00:00",
       "name": "ASTROTEL A08",
       "group": "ASTROTEL",
       "url": "https://91501.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853852+00:00"
+      "last_checked": "2026-12-24T16:28:43.845672+00:00"
     },
     "https://90598.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:43.318992+00:00",
+      "last_alert": "2026-12-24T16:28:43.319012+00:00",
       "name": "ASTROTEL A07",
       "group": "ASTROTEL",
       "url": "https://90598.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853864+00:00"
+      "last_checked": "2026-12-24T16:28:43.319014+00:00"
     },
     "https://90863.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:45.968125+00:00",
+      "last_alert": "2026-12-24T16:28:45.968139+00:00",
       "name": "DREAM D04",
       "group": "DREAM",
       "url": "https://90863.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853866+00:00"
+      "last_checked": "2026-12-24T16:28:45.968141+00:00"
     },
     "https://80303.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:39.434712+00:00",
+      "last_alert": "2026-12-24T16:28:39.434728+00:00",
       "name": "APO VIEW AVH",
       "group": "APO VIEW",
       "url": "https://80303.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853845+00:00"
+      "last_checked": "2026-12-24T16:28:39.434730+00:00"
     },
     "https://90593.staygrid.com/frontdesk/login": {
-      "status": "up",
-      "detail": "HTTP 200",
-      "down_since": null,
-      "last_alert": null,
+      "status": "down",
+      "detail": "HTTP 403",
+      "down_since": "2026-12-24T16:28:40.572705+00:00",
+      "last_alert": "2026-12-24T16:28:40.572720+00:00",
       "name": "ASTROTEL A01",
       "group": "ASTROTEL",
       "url": "https://90593.staygrid.com/frontdesk/login",
-      "last_checked": "2026-12-24T16:20:43.853848+00:00"
+      "last_checked": "2026-12-24T16:28:40.572721+00:00"
     }
   }
 }
